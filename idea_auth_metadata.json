@@ -1,0 +1,60 @@
+{
+  "certificate_id": "idea-auth-20251219-p2p-energy-001",
+  "issued_at": "2025-12-19T00:00:00Z",
+  "idea": {
+    "title": "Decentralized Peer-to-Peer Energy Trading Protocol",
+    "raw_text": "A protocol leveraging IoT smart meters and blockchain to enable direct, real-time energy sales between prosumers and consumers, bypassing central utility intermediaries. Utilizes Zero-Knowledge Proofs to verify grid stability contributions.",
+    "categories": ["Energy Tech", "Blockchain", "Smart Grid"],
+    "scores": {
+      "novelty": 75,
+      "influence": 85,
+      "originality_validity": 70
+    }
+  },
+  "baseline": {
+    "society_score": 38,
+    "domain_frontier_score": 65,
+    "method": "weighted_proxies_v1",
+    "weights": {
+      "energy": 25,
+      "compute": 25,
+      "algorithms": 15,
+      "materials": 15,
+      "networks": 10,
+      "quantum": 10
+    },
+    "evidence": [
+      {
+        "metric": "Energy",
+        "proxy": "Renewables mix high, Fusion pilots > Q1",
+        "confidence": "med-high"
+      },
+      {
+        "metric": "Compute",
+        "proxy": "2nm standard, Neuromorphic emerging",
+        "confidence": "high"
+      },
+      {
+        "metric": "AI",
+        "proxy": "Reasoning agents >90% reliability",
+        "confidence": "high"
+      }
+    ]
+  },
+  "blockchain": {
+    "anchoring_strategy": "IPFS Metadata + ERC-721/SBT Mint",
+    "token_standard": "Soulbound (SBT)",
+    "ipfs_cid": "bafybeigdyrzt5sfp7udm7hu76uh7y26nf3efuylqabf3oclgtqy55fbzci",
+    "verification_hash": "0x7f83b1657ff1fc53b92dc18148a1d65dfc2d4b1fa3d677284addd200126d9069",
+    "contract_address": "0xIdeaAuthSBT000000000000000000000000000"
+  },
+  "issuer": {
+    "service": "Idea Auth Cert",
+    "version": "1.0",
+    "stack": "Next.js 15 + TypeScript + Tailwind"
+  },
+  "privacy": {
+    "model": "Stateless / Ephemeral",
+    "notes": "No DB persistence of user ideas. Logs metadata only."
+  }
+}
